@@ -1,0 +1,2 @@
+tasting_id,roast_id,tasted_date,rest_hours,brew_method,dose_g,water_ml,grind,sweetness_1_to_5,acidity_1_to_5,bitterness_1_to_5,body_1_to_5,overall_1_to_5,flavor_notes
+TASTE-001,GUAT-001,2026-12-31,12,drip,,,,,,,,,"A little bitter, like dark chocolate."
