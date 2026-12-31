@@ -19,7 +19,7 @@ Goal: develop repeatable, minimal-adjustment profiles for the coffees we actuall
 
 | Coffee | Target | Fan | Power | Timer (min) | Result |
 |---|---|---:|---:|---:|---|
-| Guatemala | Light | 7 | 9 | 8.0 | 95 g from 113 g (15.9% loss) |
+| Guatemala | Light | 7 | 9 | 8.0 | 95 g (~15.9% loss*) |
 | Guatemala | Medium | 7 | 9 | 8.5 | 94 g (~16.8% loss*) |
 | Guatemala | Dark | 7 | 9 | 9.0 | 94 g (~16.8% loss*) |
 | Chiapas | Light | 7 | 9 | 7.5 | Planned |
