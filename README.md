@@ -23,7 +23,7 @@ Goal: develop repeatable, minimal-adjustment profiles for the coffees we actuall
 | Guatemala | Medium | 7 | 9 | 8.5 | 94 g (~16.8% loss*) |
 | Guatemala | Dark | 7 | 9 | 9.0 | 94 g (~16.8% loss*) |
 | Chiapas | Light | 7 | 9 | 7.5 | 94 g (~16.8% loss*) |
-| Chiapas | Medium | 7 | 9 | 8.0 | Planned |
+| Chiapas | Medium | 7 | 9 | 8.0 | 95 g (~15.9% loss*) |
 | Chiapas | Dark | 7 | 9 | 9.0 | Planned |
 
 *Assumes 113 g starting weight. Targets are labels for comparison, not guaranteed roast levels. See complete logs for earlier trials and uncertainty.
