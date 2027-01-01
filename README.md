@@ -8,7 +8,7 @@ Goal: develop repeatable, minimal-adjustment profiles for the coffees we actuall
 
 - [Roast data](data/roasts.csv): completed and planned batches, settings, weights, crack observations.
 - [Tasting data](data/tastings.csv): brew recipe, rest time, flavor, scores.
-- [December 31, 2026 — first Guatemala comparison and Chiapas plan](notes/2026-12-31.md).
+- [December 31, 2026 — first Guatemala and Chiapas comparisons](notes/2026-12-31.md).
 
 ## Coffees
 
@@ -24,7 +24,7 @@ Goal: develop repeatable, minimal-adjustment profiles for the coffees we actuall
 | Guatemala | Dark | 7 | 9 | 9.0 | 94 g (~16.8% loss*) |
 | Chiapas | Light | 7 | 9 | 7.5 | 94 g (~16.8% loss*) |
 | Chiapas | Medium | 7 | 9 | 8.0 | 95 g (~15.9% loss*) |
-| Chiapas | Dark | 7 | 9 | 9.0 | Planned |
+| Chiapas | Dark | 7 | 9 | 9.0 | 95 g (~15.9% loss*) |
 
 *Assumes 113 g starting weight. Targets are labels for comparison, not guaranteed roast levels. See complete logs for earlier trials and uncertainty.
 
