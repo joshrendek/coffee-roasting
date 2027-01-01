@@ -28,6 +28,18 @@ Goal: develop repeatable, minimal-adjustment profiles for the coffees we actuall
 
 *Assumes 113 g starting weight. Targets are labels for comparison, not guaranteed roast levels. See complete logs for earlier trials and uncertainty.
 
+## Weight-loss benchmarks
+
+For a 113 g green batch, use these approximate comparison targets, based on the [Sweet Maria's home-roasting reference](https://library.sweetmarias.com/how-to-calculate-weight-loss-in-coffee-roasting/):
+
+| Target | Weight loss | Approximate cooled weight |
+|---|---:|---:|
+| Light | 12–13% | 98–99 g |
+| Medium | 14–15% | 96–97 g |
+| Dark | 16–17% | 94–95 g |
+
+These are comparison goals, not hard roast-level thresholds. Starting moisture, roaster and bean differences affect weight. The current 94–95 g batches cluster near the darker end of that reference if they all started at 113 g, despite their target labels. Next light trial: aim for a cooled yield around 98–99 g, but only after adequate first-crack development. Do not sacrifice proper development or safe cooling to meet a weight number. Weigh only after cooling.
+
 ## How to log a roast
 
 1. Assign a stable ID (e.g. `CHIAPAS-004`) and record bean, reported date and batch weight.
