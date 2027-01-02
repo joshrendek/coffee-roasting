@@ -46,7 +46,7 @@ These are comparison goals, not hard roast-level thresholds. Starting moisture, 
 2. Record the fan, heater-power and timer presets; if changed, note all stages in the profile field. Record actual heating duration and first/second crack if observed.
 3. Weigh cooled beans, compute `100 × (green_g − roasted_g) / green_g`, rounded to one decimal. If weight is assumed, label it. Leave unknown fields blank.
 4. Record photo observations. Only publish appropriately cropped, metadata-free photos when intended for public sharing.
-5. Add tastings as separate rows linked by roast ID so multiple evaluations can be compared. Score 1–5 (higher means more of the characteristic, or better for overall); blank = not rated.
+5. Add tastings as separate rows linked by roast ID so multiple evaluations can be compared. Use a stable anonymous taster ID (A, B, etc.) for separate household ratings. Score 1–5 (higher means more of the characteristic, or better for overall); blank = not rated.
 6. Change one variable per comparison, keep brew recipe and rest period consistent, and update planned rows with actual results rather than inventing data.
 
 ## SR540 operating guardrails
